@@ -1,0 +1,28 @@
+{
+  "version": "3.9.0",
+  "description": "Local-first open-source alternative to Microsoft Phone Link for Android and Windows",
+  "homepage": "https://github.com/SenseGamein1/BridgerDroid",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/SenseGamein1/BridgerDroid/releases/download/v3.9.0/BridgerDroid_3.9.0_x64-setup.exe#/dl.7z",
+      "hash": "3e6d6127459cbad8decf3075e55525310ee048349791f5bdeddff3cc74677415"
+    }
+  },
+  "shortcuts": [
+    [
+      "BridgerDroid.exe",
+      "BridgerDroid"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/SenseGamein1/BridgerDroid"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/SenseGamein1/BridgerDroid/releases/download/v$version/BridgerDroid_$version_x64-setup.exe#/dl.7z"
+      }
+    }
+  }
+}
